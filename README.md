@@ -1,16 +1,157 @@
-# React + Vite
+# Supabase User Registration
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive User Registration Web Application built using React, Vite, and Supabase.
 
-Currently, two official plugins are available:
+The application allows users to submit their registration details through a web form and securely store the information in a Supabase PostgreSQL database.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 1. Project Overview
 
-## React Compiler
+The Supabase User Registration project demonstrates how to integrate a React frontend with a Supabase database to collect and store user registration information.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 2. Project Objectives
 
-## Expanding the ESLint configuration
+- Build a user-friendly registration form.
+- Collect user details including name, email, and phone number.
+- Connect the frontend application to Supabase.
+- Store registration records in a PostgreSQL database.
+- Display registration success and error messages.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 3. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| Vite | Development server and build tool |
+| JavaScript | Application functionality |
+| CSS | Website styling |
+| Supabase | Database and backend services |
+| PostgreSQL | Data storage |
+| Vercel | Website deployment |
+
+## 4. Project Features
+
+- User registration form.
+- Full Name input field.
+- Email Address input field.
+- Phone Number input field.
+- Required field validation.
+- Form submission with loading status.
+- Supabase database integration.
+- Registration success and error messages.
+- Automatic form reset after successful submission.
+
+## 5. Project Folder Structure
+
+```text
+Supabase-User-Registration/
+│
+├── public/
+│
+├── src/
+│   ├── lib/
+│   │   └── supabase.js
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   └── index.css
+│
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+## 6. How to Run Locally
+
+### Prerequisites
+
+- Node.js (LTS version)
+- npm
+- Git
+- Supabase account
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Rajkumar03101980/Supabase-User-Registration.git
+```
+
+### Step 2: Open the Project
+
+```bash
+cd Supabase-User-Registration
+```
+
+### Step 3: Install Dependencies
+
+```bash
+npm install
+```
+
+### Step 4: Configure Supabase
+
+Create a `.env.local` file in the project root.
+
+Add the following environment variables:
+
+```env
+VITE_SUPABASE_URL=your_supabase_project_url
+VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
+```
+
+Replace the example values with your actual Supabase project credentials.
+
+Ensure that your Supabase project has a `users` table with the required `name`, `email`, and `phone` columns and appropriate insert permissions.
+
+### Step 5: Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+### Step 6: Build the Project
+
+```bash
+npm run build
+```
+
+## 7. Future Improvements
+
+- Implement Supabase Authentication.
+- Add user login and logout functionality.
+- Add email verification.
+- Add user profile management.
+- Implement duplicate email validation.
+- Add an admin dashboard to manage registrations.
+- Improve form validation and error handling.
+
+## 8. Screenshots
+
+Screenshots of the registration application will be added here to demonstrate the user interface and functionality.
+
+## 9. Live Demo
+
+Visit the deployed application:
+
+[Supabase User Registration – Live Website](https://supabase-user-registration.vercel.app/)
+
+## 10. GitHub Repository
+
+[View Supabase-User-Registration on GitHub](https://github.com/Rajkumar03101980/Supabase-User-Registration)
+
+## 11. Security Notes
+
+- Keep environment files and private credentials out of GitHub.
+- Use only the Supabase publishable key in the frontend.
+- Never expose the Supabase service role key in frontend code.
+- Configure appropriate Row Level Security (RLS) policies for database access.
+
+## 12. Author
+
+Developed as a React and Supabase learning project.
+
