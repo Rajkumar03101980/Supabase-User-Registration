@@ -133,6 +133,7 @@ npm run build
 ## 8. Screenshots
 
 Screenshots of the registration application will be added here to demonstrate the user interface and functionality.
+<img width="1228" height="653" alt="image" src="https://github.com/user-attachments/assets/de7994d9-8524-4915-a798-6b35c0b0b7c1" />
 
 ## 9. Live Demo
 
